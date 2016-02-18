@@ -1,1 +1,1 @@
-# Welcome to the sysadmin wiki!
+# Welcome to the Systems Admininstration wiki!
