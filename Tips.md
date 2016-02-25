@@ -6,3 +6,8 @@
 ####  Logging in/out
 * Login - su username
 * Logout - exit
+
+### Adding user
+sudo adduser <username>          # Add user
+sudo usermod -aG sudo <username> # Add user to the particular group
+getent group sudo                # Check who is in the group
