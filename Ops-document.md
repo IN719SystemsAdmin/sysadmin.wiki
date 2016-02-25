@@ -7,7 +7,7 @@ Contacts: Jacob, Ili, Joshua
 
 ### Deploy
 Servers:
-* ad (MS Windows Server 2012) - 1. IP add: 10.25.1.98    2. Port no.:
+* ad (MS Windows Server 2012) - 1. IP add: 10.25.1.98----2. Port no.:
 * app (Ubuntu)- 1. IP add: 10.25.1.95    2. Port no.: 
 * db (Linux) - 1. IP add: 10.25.1.99    2. Port no.: 
 * mgmt (Linux) - 1. IP add: 10.25.1.94    2. Port no.:
