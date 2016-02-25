@@ -8,7 +8,7 @@
 ### Deploy
 Servers:
 * ad (MS Windows Server 2012) - IP add: 10.25.1.98
-* app (Ubuntu)- IP add: 10.25.1.95
+* app (Ubuntu) - IP add: 10.25.1.95
 * db (Linux) - IP add: 10.25.1.99
 * mgmt (Linux) - IP add: 10.25.1.94
 * storage (Linux) - IP add: 10.25.1.96
