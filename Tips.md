@@ -13,7 +13,7 @@
 * **getent group sudo**                # Check who is in the group
 
 ### Giving permissions to sudo users
-* Go into **su** mode
+* Go into **su** mode # root/@(_servername_:/#)
 * Edit /etc/sudoers file
 * (_username_) ALL=(ALL) ALL
 * Save & exit
