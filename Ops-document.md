@@ -7,11 +7,16 @@ Contacts: Jacob, Ili, Joshua
 
 ### Deploy
 Servers:
-* ad (MS Windows Server 2012) - 1. IP add: 10.25.1.98----2. Port no.:
-* app (Ubuntu)- 1. IP add: 10.25.1.95    2. Port no.: 
-* db (Linux) - 1. IP add: 10.25.1.99    2. Port no.: 
-* mgmt (Linux) - 1. IP add: 10.25.1.94    2. Port no.:
-* storage (Linux) - 1. IP add: 10.25.1.96   2. Port no.:
+* ad (MS Windows Server 2012) - IP add: 10.25.1.98
+* app (Ubuntu)- IP add: 10.25.1.95
+* db (Linux) - IP add: 10.25.1.99
+* mgmt (Linux) - IP add: 10.25.1.94
+* storage (Linux) - IP add: 10.25.1.96
+
+Port numbers:
+* SSH: 22
+* DNS: 53
+* SQL Server: 156
 
 ### Common Tasks
 
