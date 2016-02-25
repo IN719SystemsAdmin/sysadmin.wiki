@@ -16,7 +16,7 @@ Port numbers:
 * SQL Server: 156
 
 ### Disaster Recovery Plans & Procedures
-* Backups/Restores are tested periodically
+* Backups/Restores are tested periodically (by simulating a total failure & doing a "full restore")
 * Keep at least 2-4 backups
 
 ### Service Level Agreement
