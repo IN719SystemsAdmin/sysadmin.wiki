@@ -2,9 +2,6 @@
 * Availability: Weekdays 9am - 5pm
 * Contacts: Jacob, Ili, Joshua
 
-### Build
-
-
 ### Deploy
 Servers:
 * ad (MS Windows Server 2012) - IP add: 10.25.1.98
@@ -17,12 +14,6 @@ Port numbers:
 * SSH: 22
 * DNS: 53
 * SQL Server: 156
-
-### Common Tasks
-
-
-### Pager Playbook
-
 
 ### Disaster Recovery Plans & Procedures
 
