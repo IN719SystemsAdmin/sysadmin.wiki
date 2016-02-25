@@ -1,6 +1,7 @@
 ### Overview
 * Availability: Weekdays 9am - 5pm
 * Contacts: Jacob, Ili, Joshua
+* Method of contact : Ticketing system
 
 ### Deploy
 Servers:
