@@ -3,6 +3,8 @@
 * **sudo apt-get upgrade**       # Strictly upgrades the current packages
 * **sudo apt-get dist-upgrade**  # Installs updates (new ones)
 
+### Install **sudo** on console
+* aptitude install sudo
 ####  Logging in/out
 * Login - **su (_username_)**
 * Logout - **exit**
