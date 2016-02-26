@@ -21,3 +21,4 @@
 * (_username_) ALL=(ALL) ALL
 * Save & exit
 * Login to individual account & apply updates, etc...
+* https://www.cs.colostate.edu/helpdocs/vi.html - more on **vi**
