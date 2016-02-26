@@ -5,6 +5,7 @@
 
 ### Install **sudo** on console
 * aptitude install sudo
+
 ####  Logging in/out
 * Login - **su (_username_)**
 * Logout - **exit**
