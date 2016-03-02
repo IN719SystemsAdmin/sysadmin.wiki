@@ -20,8 +20,8 @@ IP add: 10.25.1.98
 
 **View Users in Powershell:**
 
-1. Get-ADUser -Filter * -SearchBase "dc=directory,dc=micro-agents,dc=net" ----> Gives all users in directory
+1. Get-ADUser -Filter * -SearchBase "dc=directory,dc=micro-agents,dc=net" ----> Returns all users in directory
 
-2. Get-ADUser -Filter * -SearchBase "ou=OwnCloud Users,dc=directory,dc=micro-agents,dc=net" ----> Gives all users in      'OwnCloud' Organization.
+2. Get-ADUser -Filter * -SearchBase "ou=OwnCloud Users,dc=directory,dc=micro-agents,dc=net" ----> Returns all users in      'OwnCloud' Organization.
 
-3. Get-ADUser -Filter * -SearchBase "cn=ongs2,cn=users,dc=directory,dc=micro-agents,dc=net"  ----> Gives a particular user
+3. Get-ADUser -Filter * -SearchBase "cn=ongs2,cn=users,dc=directory,dc=micro-agents,dc=net"  ----> Returns only a particular user
