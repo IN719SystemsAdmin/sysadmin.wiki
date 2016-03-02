@@ -1,5 +1,7 @@
 IP add: 10.25.1.98
-### Active DIrectory Set-up
+### Active Directory Set-up
+***
+
 **Carry out the following steps:**
 
 1. Log into your ad server and open the server manager.
