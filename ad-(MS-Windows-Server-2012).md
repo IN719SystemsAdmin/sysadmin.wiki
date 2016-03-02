@@ -14,5 +14,5 @@ IP add: 10.25.1.98
 9. The default paths are ok, but note that this is where your AD DS data will be stored. That's important
    when we plan backups. Click next.
 10. Use the "View Script" option to save a script that can be used for an unattended install if you need to
-    restore your domain. This script is the kind of thing that should go in your source code repo.
-    restarted server to run prerequisite check on script.
+    restore your domain. 
+11. Restarted server to run prerequisite check on script.
