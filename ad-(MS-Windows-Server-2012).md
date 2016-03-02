@@ -16,3 +16,12 @@ IP add: 10.25.1.98
 10. Use the "View Script" option to save a script that can be used for an unattended install if you need to
     restore your domain. 
 11. Restarted server to run prerequisite check on script.
+
+
+**View Users in Powershell:**
+
+1. Get-ADUser -Filter * -SearchBase "dc=directory,dc=micro-agents,dc=net" ----> Gives all users in directory
+
+2. Get-ADUser -Filter * -SearchBase "ou=OwnCloud Users,dc=directory,dc=micro-agents,dc=net" ----> Gives all users in      'OwnCloud' Organization.
+
+3. Get-ADUser -Filter * -SearchBase "cn=ongs2,cn=users,dc=directory,dc=micro-agents,dc=net"  ----> Gives a particular user
