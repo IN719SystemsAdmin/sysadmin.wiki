@@ -8,6 +8,7 @@
 
 ####  Logging in/out
 * Login - **su (_username_)**
+* Login - **sudo su** ---> for ubuntu machines
 * Logout - **exit**
 
 ### Adding user
