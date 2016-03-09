@@ -11,5 +11,7 @@ cat passwd
 cd ~ = home directory
    
 ls -la
+   
 chown <username>:<username or group> .(. = current directory)
+   
 chown -R <username>:<username or group> . (R = recurrent)
