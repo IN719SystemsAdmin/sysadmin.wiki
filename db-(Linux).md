@@ -1,6 +1,6 @@
 IP add: 10.25.1.99
 
-usermod -m -d /home/<username> <username>
+usermod -m -d /home/username username
    
 cd /etc
    
