@@ -11,6 +11,13 @@ Servers:
 * mgmt (Linux) - IP add: 10.25.1.94
 * storage (Linux) - IP add: 10.25.1.96
 
+/etc/hosts
+10.25.1.98 ad ad.micro-agents.net
+10.25.1.95 app app.micro-agents.net
+10.25.1.99 db db.micro-agents.net
+10.25.1.94 mgmt mgmt.micro-agents.net
+10.25.1.96 storage storage.micro-agents.net
+
 Port numbers:
 * SSH: 22
 * DNS: 53
