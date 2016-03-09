@@ -11,7 +11,7 @@ Servers:
 * mgmt (Linux) - IP add: 10.25.1.94
 * storage (Linux) - IP add: 10.25.1.96
 
-/etc/hosts
+/etc/hosts file:
 * 10.25.1.98 ad ad.micro-agents.net
 * 10.25.1.95 app app.micro-agents.net
 * 10.25.1.99 db db.micro-agents.net
