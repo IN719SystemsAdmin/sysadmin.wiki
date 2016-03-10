@@ -34,4 +34,4 @@ chown -R username:username or group . (R = recurrent)
   elsif $osfamily == 'windows' {
      include win_hosts
    }
-}'
+}
