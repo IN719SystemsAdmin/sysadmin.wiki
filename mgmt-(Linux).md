@@ -15,7 +15,7 @@ IP add: 10.25.1.94
 * Create file: /etc/puppet/manifests/nodes.pp
 * Add: node 'db.micro-agents.net' { package { 'vim': ensure => present } }
 * Add: node 'db.micro-agents.net' { package { 'mc': ensure => present } }
-* (This directs Puppet to be sure that those packages are installed on our agent - or at least will, when you add the following line to: **/etc/puppet/manifests/site.pp** (**import 'nodes.pp'**)
+* (This directs Puppet to be sure that those packages are installed on our agent - or at least will, when you add the following line to: **/etc/puppet/manifests/site.pp**) **import 'nodes.pp'**
 * Go back to **db server** and restart it to speed the process along (Ctrl + c, up-arrow, enter)
 * Login to **db server** in another session & check to see if vim & mc were installed
 
