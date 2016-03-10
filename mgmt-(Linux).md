@@ -31,6 +31,7 @@ IP add: 10.25.1.94
 * class sudo { package { 'sudo':ensure => present, } file { '/etc/sudoers':owner => "root", group => "root", mode => 0440, source => "puppet:///modules/sudo/etc/sudoers", require => Package['sudo'], } }
 * We defined a class, "sudo" with 2 resources in it. 1st makes sure that the sudo package is installed. 2nd directs Puppet to copy the config file we'll place in the module & it also sets the various properties on the copied file.
 * We need to place a copy of a sudoers file in the module. Take a good copy of your sudoers file & copy it to **/etc/puppet/modules/sudo/files/etc/sudoers** Must be a file (NOT a directory).
+* Change permissions for the **sudoers** file **chmod 775**
 * Once the module is ready, we can apply to a node. To do this, you only need to add 1 line to the **nodes.pp** file
 * In the node resource you created for the **db server**, add the line: **include sudo**
 * You can watch the agent apply the config by starting it manually: **sudo puppet agent --server=mgmt.micro-agents.net --no daemonize --verbose --onetime
