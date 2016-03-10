@@ -15,3 +15,8 @@ ls -la
 chown username:username or group> .(. = current directory)
    
 chown -R username:username or group . (R = recurrent)
+
+### Puppetmaster setup
+* apt-get (to install the puppet package & its dependencies
+* puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose (to connect agent to puppet server manually)
+* Ctrl + C (to stop the service)
