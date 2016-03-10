@@ -21,3 +21,5 @@ chown -R username:username or group . (R = recurrent)
 * puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose (to connect agent to puppet server manually)
 * Ctrl + C (to stop the service)
 * Go back to **mgmt server** for more config
+* To test puppet out, remove vim: sudo apt-get remove vim
+* Go back to **mgmt server** for more config
