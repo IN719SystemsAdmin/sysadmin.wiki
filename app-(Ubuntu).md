@@ -1,3 +1,5 @@
+IP add: 10.25.1.95
+
 To login to supersuer: sudo su
 
 
@@ -7,4 +9,3 @@ To login to supersuer: sudo su
 * nameserver 10. . . 
 * nameserver 10. . .
 
-IP add: 10.25.1.95
