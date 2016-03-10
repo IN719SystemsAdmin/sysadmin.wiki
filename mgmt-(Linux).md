@@ -8,11 +8,11 @@ IP add: 10.25.1.94
 * Next, create the file **/etc/puppet/manifests/site.pp** (Should be empty atm)
 * Restart puppetmaster with the command: **sudo /etc/init.d/puppetmaster restart**
 * Go to **Step 2** (db server)
-* After **Step 2 (db)**, run command: puppet cert --list (you should see the signing request for your agent)
-* Sign the key with the command: cert --sign db.micro-agents.net
+* After **Step 2 (db)**, run command: **puppet cert --list** (you should see the signing request for your agent)
+* Sign the key with the command: **cert --sign db.micro-agents.net** (For Ubuntu, **cert --sign app**)
 
 ###Sample Agent Config
-* Create file: /etc/puppet/manifests/nodes.pp
+* Create file: **/etc/puppet/manifests/nodes.pp**
 * Add: node 'db.micro-agents.net' { package { 'vim': ensure => present } }
 * Add: node 'db.micro-agents.net' { package { 'mc': ensure => present } }
 * (This directs Puppet to be sure that those packages are installed on our agent - or at least will, when you add the following line to: **/etc/puppet/manifests/site.pp**) **import 'nodes.pp'**
