@@ -3,7 +3,7 @@
 ### Puppetmaster setup
 * puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose
 * Ctrl + C (to stop the service)
-
+### 
 * cd /etc
 * cd default
 * ls
