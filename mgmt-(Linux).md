@@ -3,8 +3,8 @@ IP add: 10.25.1.94
 ### Puppetmaster Setup
 * apt-get install <package>(to install the puppermaster package & its dependencies)
 * Edit **/etc/puppet/puppet.conf**
-* Add the lines: **[master]**
-* AND **certname=mgmt.micro-agents.net**
+* Add: **[master]
+       certname=mgmt.micro-agents.net**
 * Next, create the file **/etc/puppet/manifests/site.pp** (Should be empty atm)
 * Restart puppetmaster with the command: **sudo /etc/init.d/puppetmaster restart**
 * Go to **Step 2** (db server)
