@@ -25,13 +25,3 @@ chown -R username:username or group . (R = recurrent)
 ### Sample Agent Configuration
 * Remove vim: sudo apt-get remove vim
 * Go back to **mgmt server** for more config
-
-### Module Manifest
-`class hosts_file {
-  if $osfamily == 'Debian' {
-    include deb_hosts
-  }
-  elsif $osfamily == 'windows' {
-     include win_hosts
-   }
-}
