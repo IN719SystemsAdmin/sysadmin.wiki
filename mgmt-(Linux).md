@@ -44,3 +44,20 @@ IP add: 10.25.1.94
 * vi puppet
 * START=yes (then save)
 
+### Module Setup
+* Create a standard module structure in ** /etc/puppet/modules** directory of puppetmaster.
+* **hosts_file**
+* **hosts_file/manifests**
+* **hosts_file/files**
+* **hosts_file/templates**
+
+### Module Manifest
+class hosts_file {
+  if $osfamily == 'Debian' {
+    include deb_hosts
+  }
+  elsif $osfamily == 'windows' {
+     include win_hosts
+   }
+}
+class host_file::deb_hosts {
