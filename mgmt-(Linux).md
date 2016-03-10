@@ -1,4 +1,4 @@
-### IP add: 10.25.1.94
+# IP add: 10.25.1.94
 
 ### Puppetmaster setup
 * puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose
