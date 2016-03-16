@@ -1,5 +1,7 @@
 IP add: 10.25.1.94
 
+Lab Ticket: http://rt.micro-agents.net/rt/Ticket/Attachment/2645/1143/lab4.2-puppet-modules.pdf
+
 ### Puppetmaster Setup
 * apt-get install <package>(to install the puppermaster package & its dependencies)
 * Edit **/etc/puppet/puppet.conf**
