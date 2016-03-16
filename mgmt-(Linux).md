@@ -86,14 +86,21 @@ class hosts_file::win_hosts {
 Go to : /etc/puppet/modules/hosts_file/template
 
 debhosts.erb
+
+
 127.0.0.1       localhost <%= hostname %>
+
 10.26.1.50      ad ad.micro-agents.net
+
 10.26.1.51      app app.micro-agents.net
+
 10.26.1.52      db db.micro-agents.net
+
 10.26.1.53      mgmt mgmt.micro-agents.net
+
 10.26.1.54      backup backup.micro-agents.net
 
-# The following lines are desirable for IPv6 capable hosts
+The following lines are desirable for IPv6 capable hosts
 ::1     localhost ip6-localhost ip6-loopback
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
@@ -101,8 +108,13 @@ ff02::2 ip6-allrouters
 winhosts.erb
 
 127.0.0.1       localhost <%= hostname %>
+
 10.26.1.50      ad ad.micro-agents.net
+
 10.26.1.51      app app.micro-agents.net
+
 10.26.1.52      db db.micro-agents.net
+
 10.26.1.53      mgmt mgmt.micro-agents.net
+
 10.26.1.54      backup backup.micro-agents.net
