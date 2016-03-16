@@ -83,7 +83,7 @@ class hosts_file::win_hosts {
 
 ###Template Files
 
-Go to : **/etc/puppet/modules/hosts_file/template**
+Go to : **/etc/puppet/modules/hosts_file/templates**
 
 debhosts.erb
 
