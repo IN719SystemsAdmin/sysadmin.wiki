@@ -1,6 +1,7 @@
 IP add: 10.25.1.94
 
 **Lab Ticket 4.2**: http://rt.micro-agents.net/rt/Ticket/Attachment/2645/1143/lab4.2-puppet-modules.pdf
+
 **Lab Ticket 4.3**: http://rt.micro-agents.net/rt/Ticket/Attachment/2765/1200/lab4.3-puppet_conditionals_templates.pdf
 
 ### Puppetmaster Setup
