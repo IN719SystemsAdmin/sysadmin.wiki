@@ -10,4 +10,6 @@ To login to supersuer: sudo su
 * nameserver 10. . .
 
 **puppet agent --enable ** **sets puppet to run on startup on ubuntu installations**
+
+
 **killall puppet** ends all puppet processes
