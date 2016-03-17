@@ -13,3 +13,6 @@ To login to supersuer: sudo su
 
 
 **killall puppet** ends all puppet processes
+
+
+**tail /var/log/syslog** view last 10 lines of system log, good for making sure things are working.
