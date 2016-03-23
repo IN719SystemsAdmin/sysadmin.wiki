@@ -25,3 +25,7 @@ chown -R username:username or group . (R = recurrent)
 ### Sample Agent Configuration
 * Remove vim: sudo apt-get remove vim
 * Go back to **mgmt server** for more config
+
+
+Download latest compatible version of puppet module (msql)
+   - _puppet module install puppetlabs-mysql_
