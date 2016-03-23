@@ -90,7 +90,7 @@ debhosts.erb
 
 127.0.0.1       localhost <%= hostname %>
 
-10.26.1.98      ad ad.micro-agents.net
+10.26.1.98      ad ad.directory.micro-agents.net
 
 10.26.1.95      app app.micro-agents.net
 
@@ -109,7 +109,7 @@ winhosts.erb
 
 127.0.0.1       localhost <%= hostname %>
 
-10.26.1.98      ad ad.micro-agents.net
+10.26.1.98      ad ad.directory.micro-agents.net
 
 10.26.1.95      app app.micro-agents.net
 
