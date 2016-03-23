@@ -27,5 +27,5 @@ chown -R username:username or group . (R = recurrent)
 * Go back to **mgmt server** for more config
 
 
-Download latest compatible version of puppet module (msql)
+### Download latest compatible version of puppet module (msql)
    - _puppet module install puppetlabs-mysql_
