@@ -41,7 +41,7 @@ IP add: 10.25.1.94
 * Change permissions for the **sudoers** file: **chmod 775**
 * Once the module is ready, we can apply to a node. To do this, you only need to add 1 line to the **nodes.pp** file
 * In the node resource you created for the **db server**, add the line: **include sudo**
-* You can watch the agent apply the config by starting it manually: **sudo puppet agent --server=mgmt.micro-agents.net --no daemonize --verbose --onetime**
+* You can watch the agent apply the config by starting it manually:     **sudo puppet agent --server=mgmt.micro-agents.net --no daemonize --verbose --onetime**
 * Create node resources for the remaining Linux hosts, and start creating modules for the resources that they have in common. **Don't forget that the mgmt server should also be an agent**
 
 ### To
