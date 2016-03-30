@@ -78,12 +78,12 @@ file {
 * START=yes (then save)
 
 ### Module Setup
-* Create a standard module structure in ```/etc/puppet/modules** directory of puppetmaster.
-* hosts_file
-* hosts_file/manifests
-* hosts_file/files
-* hosts_file/templates
-```
+* Create a standard module structure in ```/etc/puppet/modules``` directory of puppetmaster.
+* ```hosts_file```
+* ```hosts_file/manifests```
+* ```hosts_file/files```
+* ```hosts_file/templates```
+
 ### Module Manifest
 ```
 class hosts_file {
