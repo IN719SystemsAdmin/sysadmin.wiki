@@ -18,7 +18,10 @@ IP add: 10.25.1.94
 ###Sample Agent Config
 * Create file: **/etc/puppet/manifests/nodes.pp**
 * (This directs Puppet to be sure that those packages are installed on our agent - or at least will, when you add the following lines to: **/etc/puppet/manifests/site.pp**) **import 'nodes.pp'**
-* node base { { package { 'vim': ensure => present } } { package { 'mc': ensure => present } } include sudo }
+* node base 
+```
+{ { package { 'vim': ensure => present } } { package { 'mc': ensure => present } } include sudo }
+```
 * node 'db.micro-agents.net' inherits base { include mysql }
 * node 'mgmt.micro-agents.net' inherits base { include nagios3 }
 * node 'app.micro-agents.net', storage.micro-agents.net' inherits base{ } 
