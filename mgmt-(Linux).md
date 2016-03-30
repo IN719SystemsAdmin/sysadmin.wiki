@@ -37,7 +37,11 @@ IP add: 10.25.1.94
 * Edit the ```init.pp``` file & add the following:
 ```
 class sudo {
- package { 'sudo':ensure => present, } file { '/etc/sudoers':owner => "root", group => "root", mode => 0440, source => "puppet:///modules/sudo/etc/sudoers", require => Package['sudo'], 
+ package { 'sudo':ensure => present, 
+} 
+
+file { 
+'/etc/sudoers':owner => "root", group => "root", mode => 0440, source => "puppet:///modules/sudo/etc/sudoers", require => Package['sudo'], 
 } 
 }
 ```
