@@ -59,6 +59,10 @@ IP add: 10.25.1.94
 * **hosts_file/templates**
 
 ### Module Manifest
+
+
+
+
 class hosts_file {
   if $osfamily == 'Debian' {
     include deb_hosts
