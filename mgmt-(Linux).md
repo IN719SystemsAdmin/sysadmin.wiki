@@ -92,13 +92,13 @@ debhosts.erb
 
 127.0.0.1       localhost <%= hostname %>
 
-10.26.1.98      ad ad.directory.micro-agents.net
+10.26.1.50      ad ad.directory.micro-agents.net
 
-10.26.1.95      app app.micro-agents.net
+10.26.1.51      app app.micro-agents.net
 
-10.26.1.99      db db.micro-agents.net
+10.26.1.52      db db.micro-agents.net
 
-10.26.1.94      mgmt mgmt.micro-agents.net
+10.26.1.53      mgmt mgmt.micro-agents.net
 
 10.26.1.54      backup backup.micro-agents.net
 
@@ -111,12 +111,12 @@ winhosts.erb
 
 127.0.0.1       localhost <%= hostname %>
 
-10.26.1.98      ad ad.directory.micro-agents.net
+10.26.1.50      ad ad.directory.micro-agents.net
 
-10.26.1.95      app app.micro-agents.net
+10.26.1.51      app app.micro-agents.net
 
-10.26.1.99      db db.micro-agents.net
+10.26.1.52      db db.micro-agents.net
 
-10.26.1.94      mgmt mgmt.micro-agents.net
+10.26.1.53      mgmt mgmt.micro-agents.net
 
 10.26.1.54      backup backup.micro-agents.net
