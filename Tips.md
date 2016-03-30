@@ -1,7 +1,7 @@
 ### Security updates
-* ``` sudo apt-get update ```        # Fetches the list of available updates
-* ``` sudo apt-get upgrade ```      # Strictly upgrades the current packages
-* ``` sudo apt-get dist-upgrade ```  # Installs updates (new ones)
+* ``` sudo apt-get update ``` - Fetches the list of available updates
+* ``` sudo apt-get upgrade ``` - Strictly upgrades the current packages
+* ``` sudo apt-get dist-upgrade ``` - Installs updates (new ones)
 
 ### Install ``` sudo ```on console
 * ``` apt-get install sudo ```
@@ -12,9 +12,9 @@
 * Logout - ``` exit ```
 
 ### Adding user
-* ``` sudo adduser (_username_) ```          # Add user
-* ``` sudo usermod -aG sudo (_username_) ``` # Add user to the particular group
-* ``` getent group sudo ```               # Check who is in the group
+* ``` sudo adduser (_username_) ``` -  Add user
+* ``` sudo usermod -aG sudo (_username_) ``` - Add user to the particular group
+* ``` getent group sudo ```               - Check who is in the group
 
 ### Giving permissions to sudo users
 * Go into ``` su ``` mode # root/@(_servername_:/#)
