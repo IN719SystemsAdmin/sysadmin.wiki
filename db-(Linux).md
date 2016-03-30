@@ -23,7 +23,7 @@ usermod -m -d /home/username username  MIGHT NEED TO mkdir /home/username
 * Go back to **mgmt server** for more config
 
 ### Sample Agent Configuration
-* Remove vim: sudo apt-get remove vim
+* Remove vim: ``` sudo apt-get remove vim ```
 * Go back to **mgmt server** for more config
 
 
