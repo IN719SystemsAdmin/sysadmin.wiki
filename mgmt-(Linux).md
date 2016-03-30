@@ -6,7 +6,7 @@ IP add: 10.25.1.94
 
 ### Puppetmaster Setup
 * apt-get install <package>(to install the puppermaster package & its dependencies)
-* Edit **/etc/puppet/puppet.conf**
+* Edit ```/etc/puppet/puppet.conf ```
 * Add: **[master]
        certname=mgmt.micro-agents.net**
 * Next, create the file **/etc/puppet/manifests/site.pp** (Should be empty atm)
