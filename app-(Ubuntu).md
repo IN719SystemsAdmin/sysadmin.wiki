@@ -2,8 +2,9 @@ IP add: 10.25.1.95
 
 To login to supersuer: sudo su
 
-
-```/etc/resolvconf/resolv.conf.d```
+```
+/etc/resolvconf/resolv.conf.d
+```
 
 sudo vi base
 * nameserver 10. . . 
