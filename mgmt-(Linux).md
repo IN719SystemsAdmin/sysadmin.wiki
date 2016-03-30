@@ -34,8 +34,13 @@ IP add: 10.25.1.94
 * ```sudo/templates```
 * ```sudo/manifests```
 * Also, create the file: ```sudo/manifests/init.pp``` (Every modules must have this basic structure)
-* Edit the ```init.pp``` file & add the following
-* class sudo { package { 'sudo':ensure => present, } file { '/etc/sudoers':owner => "root", group => "root", mode => 0440, source => "puppet:///modules/sudo/etc/sudoers", require => Package['sudo'], } }
+* Edit the ```init.pp``` file & add the following:
+```
+class sudo {
+ package { 'sudo':ensure => present, } file { '/etc/sudoers':owner => "root", group => "root", mode => 0440, source => "puppet:///modules/sudo/etc/sudoers", require => Package['sudo'], 
+} 
+}
+```
 * We defined a class, "sudo" with 2 resources in it. 1st makes sure that the sudo package is installed. 2nd directs Puppet to copy the config file we'll place in the module & it also sets the various properties on the copied file.
 * We need to place a copy of a sudoers file in the module. Take a good copy of your sudoers file & copy it to ```/etc/puppet/modules/sudo/files/etc/sudoers``` Must be a file (NOT a directory).
 * Change permissions for the **sudoers** file: **chmod 775**
