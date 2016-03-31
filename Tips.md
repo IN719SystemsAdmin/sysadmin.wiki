@@ -3,8 +3,8 @@
 * ``` sudo apt-get upgrade ``` - Strictly upgrades the current packages
 * ``` sudo apt-get dist-upgrade ``` - Installs updates (new ones)
 
-### Install ``` sudo ```on console
-* ``` apt-get install sudo ```
+### Install ``` _(servicename)_ ```on console
+* Eg. ``` apt-get install sudo ```
 
 ####  Logging in/out
 * Login - ``` su (_username_) ```
@@ -23,3 +23,10 @@
 * Save & exit
 * Login to individual account & apply updates, etc...
 * https://www.cs.colostate.edu/helpdocs/vi.html - basic **vi** commands
+
+### Services
+* ```service _(servicename)_ start ```
+* ```service _(servicename)_ stop ```
+* ```service _(servicename)_ restart ```
+* ```service _(servicename)_ status ```
+
