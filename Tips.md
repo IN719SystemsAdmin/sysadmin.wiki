@@ -25,10 +25,10 @@
 * https://www.cs.colostate.edu/helpdocs/vi.html - basic **vi** commands
 
 ### Services
-* ``` service _(servicename)_ start ```
-* ``` service _(servicename)_ stop ```
-* ``` service _(servicename)_ restart ```
-* ``` service _(servicename)_ status ```
+* ``` service (servicename) start ```
+* ``` service (servicename) stop ```
+* ``` service (servicename) restart ```
+* ``` service (servicename) status ```
 
 ### To view log file
 * ``` tail -n 200 /var/log/syslog ```
