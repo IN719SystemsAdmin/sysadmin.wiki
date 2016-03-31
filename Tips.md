@@ -25,8 +25,15 @@
 * https://www.cs.colostate.edu/helpdocs/vi.html - basic **vi** commands
 
 ### Services
-* ```service _(servicename)_ start ```
-* ```service _(servicename)_ stop ```
-* ```service _(servicename)_ restart ```
-* ```service _(servicename)_ status ```
+* ``` service _(servicename)_ start ```
+* ``` service _(servicename)_ stop ```
+* ``` service _(servicename)_ restart ```
+* ``` service _(servicename)_ status ```
 
+### To view log file
+* ``` tail -n 200 /var/log/syslog
+
+### To switch between terminals
+* Alt + F1 (Terminal 1)
+* Alt + F2 (Terminal 2)
+* And so on...
