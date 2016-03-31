@@ -40,3 +40,9 @@
 
 ### To view running status
 * ``` top ```
+
+
+
+###To do:
+*my.cnf - comment the BIND statement
+* create user
