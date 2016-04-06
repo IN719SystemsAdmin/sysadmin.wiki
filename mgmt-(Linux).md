@@ -145,3 +145,13 @@ winhosts.erb
 
 10.26.1.54      backup backup.micro-agents.net
 ```
+
+###Install NRPE Daemon
+
+On remote server you want to monitor:
+  - install nagios-nrpe-server
+  - edit ``` /etc/nagios/nrpe.cfg ``` file
+  - Add ``` mgmt ``` to allow_hosts values
+  - Add to command section:
+        ``` command[check_disk]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% ```
+  - Restart NRPE server
