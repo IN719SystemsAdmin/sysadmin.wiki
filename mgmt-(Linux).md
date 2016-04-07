@@ -1,7 +1,7 @@
 IP add: 10.25.1.94
 
 ###Login to Nagios User Interface:
-username: ```nagiosadmin 
+username: ```nagiosadmin``` 
 password: (normal root password)
 
 ### Puppetmaster Setup
