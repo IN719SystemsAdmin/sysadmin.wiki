@@ -162,3 +162,10 @@ On remote server you want to monitor:
   - Add to command section:
         ``` command[check_disk]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% ```
   - Restart NRPE server
+
+### To create host groups
+* In /etc/nagios3/conf.d
+* ppt_(hostgroup name).cfg
+
+### To edit the hostgroups
+* /etc/nagios3/conf.d/ppt_hostgroups.cfg
