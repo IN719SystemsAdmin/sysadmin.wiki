@@ -29,3 +29,6 @@ usermod -m -d /home/username username  MIGHT NEED TO mkdir /home/username
 
 ### Download latest compatible version of puppet module (msql)
    - _puppet module install puppetlabs-mysql_
+
+### To get Nagios installed
+* apt-get install nagios3
