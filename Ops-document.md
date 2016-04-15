@@ -4,7 +4,7 @@
 * Method of contact : Ticketing system
 
 ### OP Systems Admin Slack account:
-* username: ``` t7 ```
+* username: ``` team7@rt.micro-agents.net ```
 * password: (our normal password)
 
 
