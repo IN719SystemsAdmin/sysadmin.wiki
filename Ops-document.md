@@ -3,6 +3,11 @@
 * Contacts: Jacob, Ili, Joshua
 * Method of contact : Ticketing system
 
+### OP Systems Admin Slack account:
+username: ``` t7 ```
+password: (our normal password)
+
+
 ### Deploy
 Servers:
 * ad (MS Windows Server 2012) - IP add: 10.25.1.98
