@@ -4,9 +4,8 @@
 * Method of contact : Ticketing system
 
 ### OP Systems Admin Slack account:
-username: ``` t7 ```
-
-password: (our normal password)
+* username: ``` t7 ```
+* password: (our normal password)
 
 
 ### Deploy
