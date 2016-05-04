@@ -88,7 +88,7 @@ file {
 * ```hosts_file/templates```
 
 ### Module Manifest
-```
+```javascript
 class hosts_file {
   if $osfamily == 'Debian' {
     include deb_hosts
