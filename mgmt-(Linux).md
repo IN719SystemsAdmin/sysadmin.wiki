@@ -22,8 +22,8 @@ IP add: 10.25.1.94
 * Create file: ```/etc/puppet/manifests/nodes.pp```
 * (This directs Puppet to be sure that those packages are installed on our agent - or at least will, when you add the following lines to: ```/etc/puppet/manifests/site.pp**) **import 'nodes.pp'**```
 
-```
-* node base { 
+```javascript
+node base { 
 { 
 package { 
       'vim': ensure => present 
