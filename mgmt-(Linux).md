@@ -51,7 +51,7 @@ include sudo
 * ```sudo/manifests```
 * Also, create the file: ```sudo/manifests/init.pp``` (Every modules must have this basic structure)
 * Edit the ```init.pp``` file & add the following:
-```
+```javascript
 class sudo {
  package { 'sudo':ensure => present, 
 } 
