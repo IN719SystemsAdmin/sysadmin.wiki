@@ -31,7 +31,8 @@
 * ``` service (servicename) status ```
 
 ### To view log file
-* ``` tail -n 200 /var/log/syslog ```
+* ``` tail -n 200 /var/log/syslog ``` OR 
+* ``` tail -f /var/log/syslog ```
 
 ### To switch between terminals
 * Alt + F1 (Terminal 1)
