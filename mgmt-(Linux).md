@@ -171,6 +171,12 @@ On remote server you want to monitor:
 * /etc/nagios3/conf.d/ppt_hostgroups.cfg
 
 ### msql steps
-* Adjust Bind (Allow all others to connect to it)
-* $USER3$, $USER4$
-* ``` /etc/puppet/modules/nagios/manifests/config.pp ```
+* Adjust Bind (Allow all others to connect to it) ```my.cnf ```
+* Create users in mysql
+* $USER3$, $USER4$ ``` /etc/nagios3/resource.cfg ```
+```javascript
+#check that mysql services are running
+define service {
+    check_command   check_mysql_cmdlinecred!$USER3$!$USER4$
+}
+``` ``` /etc/puppet/modules/nagios/manifests/config.pp ```
