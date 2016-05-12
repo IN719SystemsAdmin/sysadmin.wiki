@@ -7,9 +7,9 @@
 * Eg. ``` apt-get install sudo ```
 
 ####  Logging in/out
-* Login - ``` su (username) ```
-* Login - ``` sudo su ``` -  for ubuntu machines
-* Logout - ``` exit ```
+* Login: ``` su (username) ```
+* Login: ``` sudo su ``` -  for ubuntu machines
+* Logout: ``` exit ```
 
 ### Adding user
 * ``` sudo adduser (username) ``` -  Add user
