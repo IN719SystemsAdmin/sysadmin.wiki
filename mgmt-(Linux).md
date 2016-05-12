@@ -179,7 +179,8 @@ On remote server you want to monitor:
 define service {
     check_command   check_mysql_cmdlinecred!$USER3$!$USER4$
 }
-in /etc/puppet/modules/nagios/manifests/config.pp ```
+in /etc/puppet/modules/nagios/manifests/config.pp 
+```javascript
 
 ### Command to test mail
 * echo "<Message>" | mail -s "<Subject>" <email address>
