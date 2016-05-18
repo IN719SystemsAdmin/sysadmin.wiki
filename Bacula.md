@@ -6,7 +6,7 @@
 
 ``` show filesets ``` - to see what files Bacula is configured to to backup.
 
-``` status dir  status client   status storage ``` - see status of services
+``` status dir | status client | status storage ``` - see status of services
 
 ``` messages ``` - to view status messages
 
