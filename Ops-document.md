@@ -6,6 +6,7 @@
 ### OP Systems Admin Slack account:
 * username: ``` team7@rt.micro-agents.net ``` or ``` t7 ```
 * password: (our normal password)
+* Website: op-sysadmin.slack.com
 
 
 ### Deploy
