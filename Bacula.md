@@ -1,4 +1,5 @@
-**Installing Bacula:**
+###**Installing Bacula:**
+
 ``` apt-get install bacula-server ``` choose: ``` bacula-client ```
 
 ``` bconsole ``` - Bacula Configuration File (prefer  - open in a second ssh session)
