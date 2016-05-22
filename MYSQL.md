@@ -1,6 +1,6 @@
 ## MYSQL Module Set-up
 
-```javascript mysql
+``` mysql
 
 mysql/files/my.cnf
 
