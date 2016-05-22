@@ -4,17 +4,17 @@
 
 ``` mysql ```
 
-mysql/files/my.cnf
+``` mysql/files/my.cnf ```
 
-mysql/files/debian-start
+``` mysql/files/debian-start ```
 
-mysql/manifests/init.pp
+``` mysql/manifests/init.pp ```
 
-mysql/manifests/install.pp
+``` mysql/manifests/install.pp ```
 
-mysql/manifests/config.pp
+``` mysql/manifests/config.pp ```
 
-mysql/manifests/service.pp
+``` mysql/manifests/service.pp ```
 
 mysql/templates 
 
@@ -23,8 +23,8 @@ In ``` mysql/manifests/init.pp ``` insert:
 
 ``` javascript
 class mysql {
-include mysql::install, mysql::config, mysql::service
-} ```
+include mysql::install, mysql::config, mysql::service ```
+} 
 
 
 
