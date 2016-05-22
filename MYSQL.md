@@ -22,7 +22,7 @@
 ***
 
 
-*   ``` mysql/manifests/init.pp ``` :
+*   ``` mysql/manifests/init.pp ``` : Configures mysql, declares services that are running and other config file that are required
 
 ``` javascript
 class mysql {
