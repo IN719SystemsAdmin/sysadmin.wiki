@@ -14,4 +14,4 @@ mysql/manifests/config.pp
 
 mysql/manifests/service.pp
 
-mysql/templates ```
+mysql/templates
