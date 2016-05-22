@@ -2,7 +2,7 @@
 
 **On Mgmt Machine:**
 
-``` mysql
+``` mysql ```
 
 mysql/files/my.cnf
 
@@ -16,7 +16,7 @@ mysql/manifests/config.pp
 
 mysql/manifests/service.pp
 
-mysql/templates ```
+mysql/templates 
 
 
 In ``` mysql/manifests/init.pp ``` insert: 
