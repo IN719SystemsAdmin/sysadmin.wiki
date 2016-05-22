@@ -100,3 +100,14 @@ class mysql::service{
 3. ``` scp debian-start root@10.25.1.94:/etc/puppet/modules/mysql/files/debian-start ```
 
    ``` scp debian-start root@10.25.1.94:/etc/puppet/modules/mysql/files/my.cnf ```  - to copy both these files to Mgmt Server
+
+***
+Other MySQL Files:
+
+``` etc/mysql ```
+
+      ``` - debian-start ```
+     
+      ``` - my.cnf ```
+ 
+      ``` - conf.d ```
