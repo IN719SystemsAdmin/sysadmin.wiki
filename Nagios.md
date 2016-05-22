@@ -9,10 +9,17 @@
 **On Mgmt Server:**
 
 ``` nagios ````
+
 ``` nagios/manifests ```
+
       ``` config.pp ```
+
       ``` service.pp ```
+
       ``` init.pp ```
+
       ``` install.pp ```
+
 ``` nagios/files ```
+
 ``` nagios/templates ```
