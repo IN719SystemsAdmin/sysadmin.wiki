@@ -16,16 +16,16 @@
 
 ``` mysql/manifests/service.pp ```
 
-mysql/templates 
+``` mysql/templates ```
 
 
 In ``` mysql/manifests/init.pp ``` insert: 
 
 ``` javascript
 class mysql {
-include mysql::install, mysql::config, mysql::service ```
+include mysql::install, mysql::config, mysql::service 
 } 
-
+ ```
 
 
 
