@@ -19,7 +19,7 @@
 ``` mysql/templates ```
 
 
-In ``` mysql/manifests/init.pp ``` insert: 
+**In ``` mysql/manifests/init.pp ``` :** 
 
 ``` javascript
 class mysql {
@@ -27,6 +27,26 @@ include mysql::install, mysql::config, mysql::service
 } 
  ```
 
+**In ``` mysql/manifests/install.pp ``` :**
+
+``` javascript
+class mysql::install {
+  package { "mysql-server" :
+            ensure => present,
+            require => User["mysql"],
+  }
+  user { "mysql":
+         ensure => present,
+         comment => "MySQL user",
+         gid => "mysql",
+         shell => "/bin/false",
+         require => Group["mysql"],
+  }
+  group { "mysql" :
+          ensure => present,
+  }
+}
+ ```
 
 
 
