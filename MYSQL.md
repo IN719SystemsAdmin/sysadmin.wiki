@@ -48,7 +48,30 @@ class mysql::install {
 }
  ```
 
+``` mysql/manifests/config.pp ``` :
 
+``` javascript
+class mysql::config {
+  file { "/etc/mysql/my.cnf":
+    ensure => present,
+    source => "puppet:///modules/mysql/my.cnf",
+    mode => 0440,
+    owner => "mysql",
+    group => "mysql",
+    require => Class["mysql::install"],
+    notify => Class["mysql::service"],
+}
+file { "/etc/mysql/debian-start":
+    ensure => present,
+    source => "puppet:///modules/mysql/debian-start",
+    owner => "root",
+    group => "root",
+    mode => 0550,
+    require => Class ["mysql::install"],
+    notify => Class ["mysql::service"],
+    }
+}
+ ```
 
 
 
