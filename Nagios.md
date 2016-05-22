@@ -122,3 +122,8 @@ class nagios::config {
           }
 }
  ```
+
+
+***
+**Other Nagios Files:**
+ * ``` etc/nagios3 ```
