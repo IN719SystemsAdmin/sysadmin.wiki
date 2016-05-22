@@ -99,4 +99,4 @@ class mysql::service{
 2. ``` apt-get install mysql-server ``` - to manually install MySQL on machine
 3. ``` scp debian-start root@10.25.1.94:/etc/puppet/modules/mysql/files/debian-start ```
 
-``` scp debian-start root@10.25.1.94:/etc/puppet/modules/mysql/files/my.cnf ```  - to copy both these files to Mgmt Server
+   ``` scp debian-start root@10.25.1.94:/etc/puppet/modules/mysql/files/my.cnf ```  - to copy both these files to Mgmt Server
