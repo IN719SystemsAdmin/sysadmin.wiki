@@ -86,18 +86,7 @@ class nagios::config {
                         alias => 'Systems Administrators',
                         members => 'ongs2',
                       }
-  nagios_host { 'storage.micro-agents.net':
-                target => '/etc/nagios3/conf.d/ppt_hosts.cfg',
-                alias => 'storage',
-                address => '10.25.1.96',
-                check_period => '24x7',
-                max_check_attempts => 3,
-                check_command => 'check-host-alive',
-                notification_interval => 30,
-                notification_period => '24x7',
-                notification_options => 'd,u,r',
-                contact_groups => 'sysadmins',
-                }
+
   nagios_host { 'db.micro-agents.net':
                 target => '/etc/nagios3/conf.d/ppt_hosts.cfg',
                 alias => 'db',
@@ -110,18 +99,6 @@ class nagios::config {
                 notification_options => 'd,u,r',
                 contact_groups => 'sysadmins',
                }
-nagios_host { 'app.micro-agents.net':
-               target => '/etc/nagios3/conf.d/ppt_hosts.cfg',
-               alias => 'app',
-               address => '10.25.1.95',
-               check_period => '24x7',
-               max_check_attempts => 3,
-               check_command => 'check-host-alive',
-               notification_interval => 30,
-               notification_period => '24x7',
-               notification_options => 'd,u,r',
-               contact_groups => 'sysadmins',
-        }
 
   nagios_service {'MySQL':
                   service_description => 'MySQL DB',
@@ -137,29 +114,11 @@ nagios_host { 'app.micro-agents.net':
                   notification_options => 'w,u,c',
                   contact_groups => 'sysadmins',
                  }
- nagios_service {'check_remote_disks':
-                  service_description => 'disk check for remote servers',
-                  hostgroup_name => 'remote-disk-check',
-                  target => '/etc/nagios3/conf.d/ppt_nrpe_service.cfg',
-                  check_command => 'check_nrpe_1arg!check_hd',
-                  max_check_attempts => 3,
-                  retry_check_interval => 1,
-                  normal_check_interval => 5,
-                  check_period => '24x7',
-                  notification_interval => 30,
-                  notification_period => '24x7',
-                  notification_options => 'w,u,c',
-                  contact_groups => 'sysadmins',
-                }
+ 
   nagios_hostgroup{'db-servers':
                    target => '/etc/nagios3/conf.d/ppt_hostgroups.cfg',
                    alias => 'Database Servers',
                    members => 'db.micro-agents.net',
-                  }
-  nagios_hostgroup{'remote-disk-check':
-                   target => '/etc/nagios3/conf.d/ppt_hostgroups.cfg',
-                   alias => 'Remote Servers',
-                   members => 'storage.micro-agents.net,db.micro-agents.net,app.micro-agents.net',
-                  }
+          }
 }
  ```
