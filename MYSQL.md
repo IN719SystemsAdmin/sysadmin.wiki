@@ -106,8 +106,8 @@ Other MySQL Files:
 
 ``` etc/mysql ```
 
-      ``` - debian-start ```
+      * debian-start 
      
-      ``` - my.cnf ```
+      * my.cnf 
  
-      ``` - conf.d ```
+      * conf.d 
