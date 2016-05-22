@@ -51,7 +51,7 @@ class mysql::install {
 }
  ```
 
-*  ``` mysql/manifests/config.pp ``` :
+*  ``` mysql/manifests/config.pp ``` : Directive will notify mysql service ---> to restart mysql daemon whenever its configuration changes
 
 ``` javascript
 class mysql::config {
@@ -76,7 +76,7 @@ file { "/etc/mysql/debian-start":
 }
  ```
 
-*  ``` mysql/manifests/service.pp ``` :
+*  ``` mysql/manifests/service.pp ``` : Makes sure that mysql services is running
 
 ``` javascript
 class mysql::service{
