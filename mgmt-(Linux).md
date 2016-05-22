@@ -1,6 +1,9 @@
-IP add: 10.25.1.94
+### Management Server
+``` mgmt.micro-agents.net / 10.25.1.94 ```
 
-### Puppetmaster Setup
+***
+
+##Puppetmaster Setup:
 * apt-get install <package>(to install the puppermaster package & its dependencies)
 * Edit ```/etc/puppet/puppet.conf ```
 * Add: **[master]
@@ -11,7 +14,7 @@ IP add: 10.25.1.94
 * After **Step 2 (db)**, run command: **puppet cert --list** (you should see the signing request for your agent)
 * Sign the key with the command: **cert --sign db.micro-agents.net** (For Ubuntu, **cert --sign app**)
 
-###Sample Agent Config
+##Sample Agent Config:
 * Create file: ```/etc/puppet/manifests/nodes.pp```
 * (This directs Puppet to be sure that those packages are installed on our agent - or at least will, when you add the following lines to: ```/etc/puppet/manifests/site.pp**) **import 'nodes.pp'**```
 
@@ -39,7 +42,7 @@ include sudo
 ***
 
 
-###Creating a Puppet Module
+##Creating a Puppet Module:
 * Create sudo module in: **/etc/puppet/modules**
 * Create following directories, all under: ```**/etc/puppet/modules**```
 * ```sudo```
@@ -70,33 +73,26 @@ file {
 * You can watch the agent apply the config by starting it manually:     ```sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose --onetime```
 * Create node resources for the remaining Linux hosts, and start creating modules for the resources that they have in common. **Don't forget that the mgmt server should also be an agent**
 
-
 ***
 
-
-### To
+##To
 * cd /etc
 * cd default
 * ls
-* vi puppet
 * START=yes (then save)
-
 
 ***
 
-
-### Module Setup
+##Module Setup:
 * Create a standard module structure in ```/etc/puppet/modules``` directory of puppetmaster.
 * ```hosts_file```
 * ```hosts_file/manifests```
 * ```hosts_file/files```
 * ```hosts_file/templates```
 
-
 ***
 
-
-### Module Manifest
+##Module Manifest:
 ```javascript
 class hosts_file {
   if $osfamily == 'Debian' {
@@ -123,11 +119,9 @@ class hosts_file::win_hosts {
 }
 ```
 
-
 ***
 
-
-###Template Files
+##Template Files:
 
 Go to : ```/etc/puppet/modules/hosts_file/templates```
 
@@ -170,7 +164,7 @@ winhosts.erb
 ***
 
 
-###Install NRPE Daemon
+##Install NRPE Daemon:
 
 On remote server you want to monitor:
   - install nagios-nrpe-server
@@ -191,11 +185,9 @@ On remote server you want to monitor:
 ** To edit the hostgroups**
 * /etc/nagios3/conf.d/ppt_hostgroups.cfg
 
-
 ***
 
-
-### MySQL Steps:
+##MySQL Steps:
 
 * Adjust Bind (Allow all others to connect to it) ```my.cnf ```
 * Create users in mysql
