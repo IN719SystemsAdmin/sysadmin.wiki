@@ -30,7 +30,7 @@ include mysql::install, mysql::config, mysql::service
 } 
  ```
 
-*  ``` mysql/manifests/install.pp ``` :
+*  ``` mysql/manifests/install.pp ``` : Makes sure that mysql is installed and also defines the user and its groups
 
 ``` javascript
 class mysql::install {
