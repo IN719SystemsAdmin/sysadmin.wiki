@@ -19,7 +19,7 @@
 ``` mysql/templates ```
 
 
-**In ``` mysql/manifests/init.pp ``` :** 
+1. ``` mysql/manifests/init.pp ``` :
 
 ``` javascript
 class mysql {
@@ -27,7 +27,7 @@ include mysql::install, mysql::config, mysql::service
 } 
  ```
 
-**In ``` mysql/manifests/install.pp ``` :**
+2. ``` mysql/manifests/install.pp ``` :
 
 ``` javascript
 class mysql::install {
@@ -48,7 +48,7 @@ class mysql::install {
 }
  ```
 
-``` mysql/manifests/config.pp ``` :
+3. ``` mysql/manifests/config.pp ``` :
 
 ``` javascript
 class mysql::config {
@@ -73,6 +73,19 @@ file { "/etc/mysql/debian-start":
 }
  ```
 
+4. ``` mysql/manifests/service.pp ``` :
+
+``` javascript
+class mysql::service{
+  service { "mysql" :
+    ensure => running,
+    hasstatus => true,
+    hasrestart => true,
+    enable => true,
+    require => Class["mysql::config"],
+   }
+}
+ ```
 
 
 ***
