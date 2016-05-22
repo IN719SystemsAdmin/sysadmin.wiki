@@ -1,12 +1,5 @@
 IP add: 10.25.1.94
 
-###Login to Nagios User Interface:
-
-**go to** - 10.25.1.94/nagios3
-
-**username:** ```nagiosadmin``` 
-**password:** (normal root password)
-
 ### Puppetmaster Setup
 * apt-get install <package>(to install the puppermaster package & its dependencies)
 * Edit ```/etc/puppet/puppet.conf ```
@@ -42,6 +35,10 @@ include sudo
 * Go back to **db server** and restart it to speed the process along (reboot)
 * Login to **db server** in another session & check to see if vim & mc were installed
 
+
+***
+
+
 ###Creating a Puppet Module
 * Create sudo module in: **/etc/puppet/modules**
 * Create following directories, all under: ```**/etc/puppet/modules**```
@@ -73,6 +70,10 @@ file {
 * You can watch the agent apply the config by starting it manually:     ```sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose --onetime```
 * Create node resources for the remaining Linux hosts, and start creating modules for the resources that they have in common. **Don't forget that the mgmt server should also be an agent**
 
+
+***
+
+
 ### To
 * cd /etc
 * cd default
@@ -80,12 +81,20 @@ file {
 * vi puppet
 * START=yes (then save)
 
+
+***
+
+
 ### Module Setup
 * Create a standard module structure in ```/etc/puppet/modules``` directory of puppetmaster.
 * ```hosts_file```
 * ```hosts_file/manifests```
 * ```hosts_file/files```
 * ```hosts_file/templates```
+
+
+***
+
 
 ### Module Manifest
 ```javascript
@@ -113,6 +122,10 @@ class hosts_file::win_hosts {
    }
 }
 ```
+
+
+***
+
 
 ###Template Files
 
@@ -153,6 +166,10 @@ winhosts.erb
 10.26.1.54      backup backup.micro-agents.net
 ```
 
+
+***
+
+
 ###Install NRPE Daemon
 
 On remote server you want to monitor:
@@ -163,14 +180,23 @@ On remote server you want to monitor:
         ``` command[check_disk]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% ```
   - Restart NRPE server
 
+
+***
+
+
 ### To create host groups
 * In /etc/nagios3/conf.d
 * ppt_(hostgroup name).cfg
 
-### To edit the hostgroups
+** To edit the hostgroups**
 * /etc/nagios3/conf.d/ppt_hostgroups.cfg
 
-### msql steps
+
+***
+
+
+### MySQL Steps:
+
 * Adjust Bind (Allow all others to connect to it) ```my.cnf ```
 * Create users in mysql
 * $USER3$, $USER4$ ``` /etc/nagios3/resource.cfg ```
@@ -181,5 +207,8 @@ define service {
 }
 in /etc/puppet/modules/nagios/manifests/config.pp 
 ```
+
+***
+
 ### Command to test mail
 * echo "<*Message*>" | mail -s "<*Subject*>" <*email address*>
