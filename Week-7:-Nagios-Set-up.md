@@ -12,21 +12,23 @@
 
 **On Mgmt Server:**
 
-``` nagios ````
+``` 
+nagios
 
-``` nagios/manifests ```
+nagios/manifests
 
-``` nagios/files ```
+nagios/files
 
-``` nagios/templates ```
+nagios/templates
 
-``` nagios/manifests/service.pp ```
+nagios/manifests/service.pp
 
-``` nagios/manifests/init.pp ``` 
+nagios/manifests/init.pp
 
-``` nagios/manifests/install.pp ```
+nagios/manifests/install.pp
 
-``` nagios/manifests/config.pp ```
+nagios/manifests/config.pp
+ ```
 
 
 * ``` nagios/manifests/service.pp ``` :
