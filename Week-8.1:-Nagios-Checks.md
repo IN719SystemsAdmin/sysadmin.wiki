@@ -1,6 +1,6 @@
 ## Nagios Checks
 
-** Local Services:**
+*Local Services:*
 
 * in ``` /etc/nagios3/conf.d/localhost_nagios2.cfg ```
 
@@ -24,6 +24,6 @@
 
      * Add in ``` define command ``` : ``` command_name   check_mysql ```
          
-                                      ``` command_line  /usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' ```
+             ``` command_line  /usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' ```
 
      
