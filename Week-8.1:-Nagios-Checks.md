@@ -24,7 +24,6 @@
 
      * Add in ``` define command ``` : ``` command_name   check_mysql ```
          
-             ``` command_line  /usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$'
- ```
+``` command_line  /usr/lib/nagios/plugins/check_mysql -H '$HOSTADDRESS$' ```
 
      
