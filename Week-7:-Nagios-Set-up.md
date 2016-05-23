@@ -14,19 +14,12 @@
 
 ``` 
 nagios
-
 nagios/manifests
-
 nagios/files
-
 nagios/templates
-
 nagios/manifests/service.pp
-
 nagios/manifests/init.pp
-
 nagios/manifests/install.pp
-
 nagios/manifests/config.pp
  ```
 
