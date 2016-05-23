@@ -5,7 +5,7 @@
 **NRPE Server Configuration**
 
 1. Use the ``` df ``` command to find the device id of hard disk
-2. ``` apt-get nagios-nrpe-server ``` (in db server)
+2. ``` apt-get install nagios-nrpe-server ``` (in db server)
 3. Edit file ``` /etc/nagios/nrpe.cfg ``` (in db server)
 4. Find line ``` allowed_hosts ``` change it to allow requests from ``` mgmt.micro-agents.net ```
 5. Find ``` Command definition ``` change command name to ``` check_hd ``` then add your hard disk id.
