@@ -1,5 +1,7 @@
 ## Adding Users to server:
 
+[Lab 1: Add Users](http://rt.micro-agents.net/rt/Ticket/Display.html?id=92)
+
 **Adder User:**
 
 ``` sudo adduser ongs2 sudo ```
