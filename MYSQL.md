@@ -1,4 +1,7 @@
+
 ## MySQL Module Set-up
+
+[Lab 5.1: Puppet Module for MySQL](http://rt.micro-agents.net/rt/Ticket/Display.html?id=254)
 
 **On Mgmt Machine:**
 
