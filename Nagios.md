@@ -1,3 +1,5 @@
+[Lab 7.1 - Create Nagios Puppet Modules](http://rt.micro-agents.net/rt/Ticket/Display.html?id=293)
+
 ## Nagios Web Console
 1. Go to: ``` 10.25.1.94/nagios3 ```
 2. **Username:** ``` nagiosadmin ```
