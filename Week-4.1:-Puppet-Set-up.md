@@ -19,5 +19,5 @@
 
 **On Windows Server:**
 
-Find Hosts files in ``` C:\Windows\System32\drivers\etc ```
+* Find Hosts files in ``` C:\Windows\System32\drivers\etc ```
 
