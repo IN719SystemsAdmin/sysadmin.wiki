@@ -5,21 +5,16 @@
 
 **On Mgmt Machine:**
 
-``` mysql ```
-
-``` mysql/files/my.cnf ```
-
-``` mysql/files/debian-start ```
-
-``` mysql/manifests/init.pp ```
-
-``` mysql/manifests/install.pp ```
-
-``` mysql/manifests/config.pp ```
-
-``` mysql/manifests/service.pp ```
-
-``` mysql/templates ```
+``` 
+mysql 
+mysql/files/my.cnf 
+mysql/files/debian-start
+mysql/manifests/init.pp 
+mysql/manifests/install.pp 
+mysql/manifests/config.pp 
+mysql/manifests/service.pp
+ mysql/templates 
+ ```
 
 
 ***
