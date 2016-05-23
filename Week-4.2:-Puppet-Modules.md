@@ -5,11 +5,11 @@
 **Creating Modules:** ``` /etc/puppet/modules ```
 
 ``` 
-*sudo
-* sudo/files
-* sudo/templates
-* sudo/manifests
-* sudo/manifests/init.pp
+sudo
+sudo/files
+sudo/templates
+sudo/manifests
+sudo/manifests/init.pp
  ```
 
 * Edit ``` init.pp ``` file: 
