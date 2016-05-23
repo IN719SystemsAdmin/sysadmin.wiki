@@ -1,6 +1,6 @@
 ## Nagios Checks
 
-*Local Services:*
+**Local Services:**
 
 * in ``` /etc/nagios3/conf.d/localhost_nagios2.cfg ```
 
