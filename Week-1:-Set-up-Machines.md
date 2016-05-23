@@ -12,7 +12,8 @@
 
 **Add Users to ``` etc/Sudoers ``` file**:
 
-``` ongs2 ALL=(ALL) ALL
+``` 
+ongs2 ALL=(ALL) ALL
 vakalik1 ALL=(ALL) ALL
 thomjr5 ALL=(ALL) ALL
 cfrantz ALL=(ALL) ALL
