@@ -2,7 +2,7 @@
 
 [Lab 4.1: Preparing Puppet](http://rt.micro-agents.net/rt/Ticket/Display.html?id=189)
 
-**On All Linux Servers: **
+*On All Linux Servers: *
 
 * Check file ``` /etc/hostname ``` make sure hostname is correct
 * Edit file ``` /etc/resolv.conf ``` remove all ``` search.op.ac.nz ```
