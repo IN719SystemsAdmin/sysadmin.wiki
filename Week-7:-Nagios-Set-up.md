@@ -1,3 +1,5 @@
+## Nagios Set-up
+
 [Lab 7.1 - Create Nagios Puppet Modules](http://rt.micro-agents.net/rt/Ticket/Display.html?id=293)
 
 ## Nagios Web Console
