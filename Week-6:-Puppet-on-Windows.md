@@ -8,7 +8,7 @@
 * Copy MSI for puppet ``` version 2.7.23 ``` to server
 * Create and empty ``` lib ``` subdirectory of ``` hosts_file ``` module
 * Install: ``` dos2unix package ``` 
-* ``` Run: unix2dos /etc/puppet/modules/hosts file/templates/winhosts.erb ```
+* Run: ``` unix2dos /etc/puppet/modules/hosts file/templates/winhosts.erb ```
 
 **Install/Run Agent on Windows**
 
