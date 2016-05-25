@@ -25,4 +25,4 @@ root ALL=(ALL) ALL
 **Add Users to Ad Machine (Windows):** 
 
 * Administrative Tool/Active Directory Users and Computers/(right-click) User --> New User
-      * Add Members: ``` vakalik1, ongs2, thomjs1, cfrantz ```
+      * Add Members: ``` vakalik1, ongs2, thomjr5, cfrantz ```
