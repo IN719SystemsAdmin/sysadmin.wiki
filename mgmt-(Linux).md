@@ -121,14 +121,6 @@ class hosts_file::win_hosts {
 
 ***
 
-##To edit host files (if there is any change of IP add):
-Go to : ```/etc/nagios3/conf.d/ppt_hosts.cfg```
-
-```
-
-
-***
-
 ##Template Files:
 
 Go to : ```/etc/puppet/modules/hosts_file/templates```
