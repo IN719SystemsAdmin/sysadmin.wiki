@@ -6,7 +6,7 @@
 
 ``` sudo adduser ongs2 sudo ```
 
-``` sudo adduser thomjs1 sudo ```
+``` sudo adduser thomjr5 sudo ```
 
 ``` sudo adduser vakalik1 sudo ```
 
