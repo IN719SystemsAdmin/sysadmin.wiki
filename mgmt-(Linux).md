@@ -204,3 +204,10 @@ in /etc/puppet/modules/nagios/manifests/config.pp
 
 ### Command to test mail
 * echo "<*Message*>" | mail -s "<*Subject*>" <*email address*>
+
+***
+
+##To edit host files (if there is any change of IP add):
+Go to : ```/etc/nagios3/conf.d/ppt_hosts.cfg```
+
+```
