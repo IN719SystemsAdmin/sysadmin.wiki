@@ -126,6 +126,7 @@ Go to : ```/etc/nagios3/conf.d/ppt_hosts.cfg```
 
 ```
 
+
 ***
 
 ##Template Files:
