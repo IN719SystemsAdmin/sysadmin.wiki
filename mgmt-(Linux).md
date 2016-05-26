@@ -211,6 +211,8 @@ in /etc/puppet/modules/nagios/manifests/config.pp
 Go to : ```/etc/nagios3/conf.d/ppt_hosts.cfg```
 
 ```
+***
 
 ### Slack
 Go to: ```/etc/nagios3/slack_nagios.cfg```
+```
