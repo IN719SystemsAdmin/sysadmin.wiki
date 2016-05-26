@@ -191,6 +191,8 @@ On remote server you want to monitor:
 
 * Adjust Bind (Allow all others to connect to it) ```my.cnf ```
 * Create users in mysql
+```shell> mysql --user=root mysql```
+```mysql> CREATE USER 'finley'@'localhost' IDENTIFIED BY 'some_pass';```
 * $USER3$, $USER4$ ``` /etc/nagios3/resource.cfg ```
 ```javascript
 #check that mysql services are running
