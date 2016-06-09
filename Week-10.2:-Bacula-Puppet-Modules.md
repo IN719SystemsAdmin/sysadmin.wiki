@@ -1,6 +1,6 @@
 ## Bacula Modularisation
 
-[Lab 10.2: ](http://rt.micro-agents.net/rt/Ticket/Display.html?id=435)
+[Lab 10.2: Bacula Puppet Modules ](http://rt.micro-agents.net/rt/Ticket/Display.html?id=435)
 
 ``` Mgmt Server: ```
 
