@@ -14,7 +14,7 @@ A backup job contains a few core components:
    - **Type**: either Backup or Restore
    - **Level**: either Full or Incremental
 
-**Example:**
+**Job Example:**
 
 ``` javascript
 Job {
@@ -29,3 +29,19 @@ Job {
 }
  ```
 
+
+**FileSet Example:**
+
+``` javascript
+FileSet {
+  Name = "Full Set"
+  Include {
+    Options {
+      signature = MD5
+    }
+
+    File = /usr/sbin
+    File = /etc
+}
+ ```
+                  
