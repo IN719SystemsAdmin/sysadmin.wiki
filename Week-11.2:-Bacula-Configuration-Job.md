@@ -43,5 +43,17 @@ FileSet {
     File = /usr/sbin
     File = /etc
 }
+
+  Exclude {
+    File = /var/lib/bacula
+    File = /nonexistant/path/to/file/archive/dir
+    File = /proc
+    File = /tmp
+    File = /.journal
+    File = /.fsck
+    File = /home
+  }
+}
+
  ```
                   
