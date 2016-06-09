@@ -15,7 +15,10 @@ A backup job contains a few core components:
    - **Level**: either Full or Incremental
 
 
-**Important to remember**
+***
+
+
+### **Important to remember**
 
 In ``` etc/puppet/bacula-director/files/bacula-dir.conf ```
    - Director: 
