@@ -14,6 +14,12 @@ A backup job contains a few core components:
    - **Type**: either Backup or Restore
    - **Level**: either Full or Incremental
 
+
+**Important to remember**
+
+
+
+
 **Job Example:**
 
 ``` javascript
