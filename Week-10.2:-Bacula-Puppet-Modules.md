@@ -4,14 +4,12 @@
 
 ``` Mgmt Server: ```
 
-``` bacula-director 
+``` 
+bacula-director 
        bacula-dir.conf
-       bconsole.conf
-                   
- bacula-file 
+       bconsole.conf                  
+bacula-file 
     bacula-fd.conf
-
- bacula-storage 
+bacula-storage 
     bacula-sd.conf
-
  ```
