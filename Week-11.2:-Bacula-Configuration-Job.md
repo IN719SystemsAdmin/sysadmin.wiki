@@ -17,7 +17,7 @@ A backup job contains a few core components:
 
 **Important to remember**
 
-
+![Bacula Config](https://www.google.co.nz/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjhy_qww5rNAhWGoZQKHT6kBRMQjRwIBw&url=http%3A%2F%2Fwww.bacula.org%2F2.4.x-manuals%2Fen%2Fmain%2FCustomizin_Configurat_Files.html&psig=AFQjCNFcH4AjzwNrnM00k7KLLL74htcVTA&ust=1465547326343699)
 
 
 **Job Example:**
@@ -62,4 +62,7 @@ FileSet {
 }
 
  ```
+
+
+
                   
