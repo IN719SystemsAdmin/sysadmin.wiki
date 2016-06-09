@@ -7,9 +7,11 @@
 ``` 
 bacula-director 
        bacula-dir.conf
-       bconsole.conf                  
+       bconsole.conf
+                  
 bacula-file 
     bacula-fd.conf
+
 bacula-storage 
     bacula-sd.conf
  ```
