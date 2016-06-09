@@ -18,12 +18,17 @@ A backup job contains a few core components:
 ***
 
 
-### **Important to remember**
+### Important to remember
 
 In ``` etc/puppet/bacula-director/files/bacula-dir.conf ```
    - Director: 
         - Name: ``` mgmt.micro-agents.net-dir ``` must match Director name in ``` bconsole.conf, bacula-sd.conf, bacula-fd.conf ```
    - Password: ``` xxx ``` should match ``` Password ``` under ``` Director ``` in ``` bconsole.conf ```
+
+
+
+***
+
 
 
 **Job Example:**
