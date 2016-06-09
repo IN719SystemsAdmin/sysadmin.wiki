@@ -56,3 +56,28 @@ bacula-storage/manifests/config.pp
 bacula-storage/manifests/service.pp
 bacula-storage/templates
  ```
+
+***
+
+### Configuration
+
+Every bacula component has its own configuration files that need managing:
+
+``` bacula-director ``` needs to manage files in ``` etc/bacula/bacula-dir.conf ``` & ``` etc/bacula/bconsole.conf ```
+
+``` bacula-files ``` will manage files in ``` etc/bacula/bacula-fd.onf ```
+
+``` bacula-storage ``` will manage files in ``` etc/bacula/bacula-sd.conf ```
+
+
+***
+
+### Services
+
+Once installation and configuration have been incorporated into your Puppet Modules - add service resources:
+
+  - ``` bacula-director ``` module will ensure that ``` bacula-director service ``` is running on ``` mgmt ```
+
+  - ``` bacula-storage ``` module will ensure that ``` bacula-sd ``` is running on ``` storage ```
+
+  - ``` bacula-file ``` module will ensure that ``` bacula-fd service ``` is running on every Linux server
