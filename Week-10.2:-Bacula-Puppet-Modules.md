@@ -6,12 +6,15 @@
 
 ``` 
 bacula-director 
-       bacula-dir.conf
-       bconsole.conf
+    files
+      bacula-dir.conf
+      bconsole.conf
                   
 bacula-file 
+  files
     bacula-fd.conf
 
 bacula-storage 
+  files
     bacula-sd.conf
  ```
