@@ -1,3 +1,6 @@
+> https://github.com/IN719SystemsAdmin/sysadmin/tree/master/mgmt/etc
+
+
 ### Management Server
 ``` mgmt.micro-agents.net / 10.25.1.94 ```
 
