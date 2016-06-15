@@ -1,3 +1,5 @@
+> https://github.com/IN719SystemsAdmin/sysadmin/tree/master/db/etc/nagios
+
 IP add: 10.25.1.99
 
 usermod -m -d /home/username username  MIGHT NEED TO mkdir /home/username 
