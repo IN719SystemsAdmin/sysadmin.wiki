@@ -1,3 +1,5 @@
+> https://github.com/IN719SystemsAdmin/sysadmin/tree/master/app/etc/resolvconf/resolv.conf.d
+
 IP add: 10.25.1.95
 
 To login to supersuer: ``` sudo su ```
